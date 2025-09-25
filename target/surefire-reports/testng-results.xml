@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="3" failed="1" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-21T16:25:54 GMT-04:00" name="Suite" finished-at="2025-09-21T16:26:20 GMT-04:00" duration-ms="26521">
+    <groups>
+      <group name="ErrorHandling">
+        <method signature="ErrorValidationTest.loginError()[pri:0, instance:NishiFramework.tests.ErrorValidationTest@4d15107f]" name="loginError" class="NishiFramework.tests.ErrorValidationTest"/>
+      </group> <!-- ErrorHandling -->
+      <group name="purchase">
+        <method signature="SubmitOrdertest.submitOrderTest(java.util.HashMap)[pri:0, instance:NishiFramework.tests.SubmitOrdertest@402c4085]" name="submitOrderTest" class="NishiFramework.tests.SubmitOrdertest"/>
+      </group> <!-- purchase -->
+    </groups>
+    <test started-at="2025-09-21T16:25:54 GMT-04:00" name="Submit Order Test" finished-at="2025-09-21T16:26:18 GMT-04:00" duration-ms="24148">
+      <class name="NishiFramework.tests.SubmitOrdertest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:NishiFramework.tests.SubmitOrdertest@402c4085]" started-at="2025-09-21T16:25:54 GMT-04:00" name="launchApplication" finished-at="2025-09-21T16:25:56 GMT-04:00" duration-ms="2606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrderTest(java.util.HashMap)[pri:0, instance:NishiFramework.tests.SubmitOrdertest@402c4085]" started-at="2025-09-21T16:25:56 GMT-04:00" name="submitOrderTest" data-provider="getData" finished-at="2025-09-21T16:26:10 GMT-04:00" duration-ms="13589" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Test@123, product=ADIDAS ORIGINAL, email=test175@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrderTest -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:NishiFramework.tests.SubmitOrdertest@402c4085]" started-at="2025-09-21T16:26:10 GMT-04:00" name="closeBrowser" finished-at="2025-09-21T16:26:10 GMT-04:00" duration-ms="113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:NishiFramework.tests.SubmitOrdertest@402c4085]" started-at="2025-09-21T16:26:10 GMT-04:00" name="launchApplication" finished-at="2025-09-21T16:26:15 GMT-04:00" duration-ms="5189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrderTest(java.util.HashMap)[pri:0, instance:NishiFramework.tests.SubmitOrdertest@402c4085]" started-at="2025-09-21T16:26:15 GMT-04:00" name="submitOrderTest" data-provider="getData" finished-at="2025-09-21T16:26:17 GMT-04:00" duration-ms="2268" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Test@123, product=ZARA COAT 3, email=test175@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <button _ngcontent-bmr-c38="" routerlink="/dashboard/cart" class="btn btn-custom" style="margin-top: -10px;" tabindex="0">...</button> is not clickable at point (1188, 26). Other element would receive the click: <div _ngcontent-bmr-c11="" class="ngx-spinner-overlay ng-tns-c11-1 ng-trigger ng-trigger-fadeIn ng-star-inserted" style="background-color: rgba(51, 51, 51, 0.8); z-index: 99999; position: fixed; opacity: 1;">...</div>
+  (Session info: chrome=140.0.7339.186)
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.7.4', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2723653272f46b612dc6b7c25b1ec825, clickElement {id=f.E02BA9A22F75D864B1C9CCDA0FB4CF1D.d.7407ACF8DA20913BB8F9A27132550E7E.e.73}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.186, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: /var/folders/sr/d99hz4l979x...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55655}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:55655/devtoo..., se:cdpVersion: 140.0.7339.186, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (2723653272f46b612dc6b7c25b1ec825)] -> xpath: //button[@routerlink='/dashboard/cart']]
+Session ID: 2723653272f46b612dc6b7c25b1ec825]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button _ngcontent-bmr-c38="" routerlink="/dashboard/cart" class="btn btn-custom" style="margin-top: -10px;" tabindex="0">...</button> is not clickable at point (1188, 26). Other element would receive the click: <div _ngcontent-bmr-c11="" class="ngx-spinner-overlay ng-tns-c11-1 ng-trigger ng-trigger-fadeIn ng-star-inserted" style="background-color: rgba(51, 51, 51, 0.8); z-index: 99999; position: fixed; opacity: 1;">...</div>
+  (Session info: chrome=140.0.7339.186)
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.7.4', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2723653272f46b612dc6b7c25b1ec825, clickElement {id=f.E02BA9A22F75D864B1C9CCDA0FB4CF1D.d.7407ACF8DA20913BB8F9A27132550E7E.e.73}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.186, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: /var/folders/sr/d99hz4l979x...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55655}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:55655/devtoo..., se:cdpVersion: 140.0.7339.186, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (2723653272f46b612dc6b7c25b1ec825)] -> xpath: //button[@routerlink='/dashboard/cart']]
+Session ID: 2723653272f46b612dc6b7c25b1ec825
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy13.click(Unknown Source)
+at NishiFramework.AbstractComponents.AbstractComponent.clickOnCart(AbstractComponent.java:46)
+at NishiFramework.tests.SubmitOrdertest.submitOrderTest(SubmitOrdertest.java:30)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrderTest -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:NishiFramework.tests.SubmitOrdertest@402c4085]" started-at="2025-09-21T16:26:18 GMT-04:00" name="closeBrowser" finished-at="2025-09-21T16:26:18 GMT-04:00" duration-ms="74" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method signature="OrderHisoryTest()[pri:0, instance:NishiFramework.tests.SubmitOrdertest@402c4085]" started-at="2025-09-21T16:26:18 GMT-04:00" name="OrderHisoryTest" finished-at="2025-09-21T16:26:18 GMT-04:00" depends-on-methods="NishiFramework.tests.SubmitOrdertest.submitOrderTest" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method NishiFramework.tests.SubmitOrdertest.OrderHisoryTest() on instance NishiFramework.tests.SubmitOrdertest@402c4085 depends on not successfully finished methods 
+[NishiFramework.tests.SubmitOrdertest.submitOrderTest() on instance NishiFramework.tests.SubmitOrdertest@402c4085]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method NishiFramework.tests.SubmitOrdertest.OrderHisoryTest() on instance NishiFramework.tests.SubmitOrdertest@402c4085 depends on not successfully finished methods 
+[NishiFramework.tests.SubmitOrdertest.submitOrderTest() on instance NishiFramework.tests.SubmitOrdertest@402c4085]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderHisoryTest -->
+      </class> <!-- NishiFramework.tests.SubmitOrdertest -->
+    </test> <!-- Submit Order Test -->
+    <test started-at="2025-09-21T16:25:54 GMT-04:00" name="Error Validation Test" finished-at="2025-09-21T16:26:20 GMT-04:00" duration-ms="26521">
+      <class name="NishiFramework.tests.ErrorValidationTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:NishiFramework.tests.ErrorValidationTest@4d15107f]" started-at="2025-09-21T16:25:54 GMT-04:00" name="launchApplication" finished-at="2025-09-21T16:26:00 GMT-04:00" duration-ms="6512" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="loginError()[pri:0, instance:NishiFramework.tests.ErrorValidationTest@4d15107f]" started-at="2025-09-21T16:26:00 GMT-04:00" name="loginError" finished-at="2025-09-21T16:26:01 GMT-04:00" duration-ms="542" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginError -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:NishiFramework.tests.ErrorValidationTest@4d15107f]" started-at="2025-09-21T16:26:01 GMT-04:00" name="closeBrowser" finished-at="2025-09-21T16:26:01 GMT-04:00" duration-ms="58" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:NishiFramework.tests.ErrorValidationTest@4d15107f]" started-at="2025-09-21T16:26:01 GMT-04:00" name="launchApplication" finished-at="2025-09-21T16:26:06 GMT-04:00" duration-ms="5273" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="productVerifyError()[pri:0, instance:NishiFramework.tests.ErrorValidationTest@4d15107f]" started-at="2025-09-21T16:26:06 GMT-04:00" name="productVerifyError" finished-at="2025-09-21T16:26:20 GMT-04:00" duration-ms="14012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productVerifyError -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:NishiFramework.tests.ErrorValidationTest@4d15107f]" started-at="2025-09-21T16:26:20 GMT-04:00" name="closeBrowser" finished-at="2025-09-21T16:26:20 GMT-04:00" duration-ms="110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- NishiFramework.tests.ErrorValidationTest -->
+    </test> <!-- Error Validation Test -->
+  </suite> <!-- Suite -->
+</testng-results>
